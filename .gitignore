@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.csv
+outputs/*.xlsx
+outputs/*.csv
